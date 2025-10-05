@@ -1,0 +1,25 @@
+{
+  "name": "renopipeline-hubspot",
+  "version": "1.0.0",
+  "description": "RenoPipeline website for HubSpot CMS",
+  "main": "index.js",
+  "scripts": {
+    "upload": "hs upload --src src --dest renopipeline",
+    "watch": "hs watch --src src --dest renopipeline",
+    "build": "npm run upload",
+    "dev": "hs watch --src src --dest renopipeline"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@hubspot/cli": "^4.0.0"
+  },
+  "keywords": [
+    "hubspot",
+    "cms",
+    "website",
+    "contractor",
+    "leads"
+  ],
+  "author": "RenoPipeline",
+  "license": "MIT"
+}
